@@ -1,0 +1,13 @@
+# Install CUDA-enabled PyTorch first (RTX 3050 / CUDA 12.4):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# Then install remaining dependencies:
+#   pip install -r requirements.txt
+
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+torch
+torchvision
+ultralytics
+opencv-python
+streamlit
+pandas
